@@ -1,0 +1,58 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.db
+*.sqlite3
+
+# --- Environnements virtuels ---
+venv/
+.env/
+.env.local
+.venv/
+env/
+ENV/
+
+# --- Logs ---
+*.log
+logs/
+debug.log
+
+# --- Build / Distribution ---
+build/
+dist/
+*.egg-info/
+*.egg
+
+# --- Cache divers ---
+.cache/
+.ipynb_checkpoints/
+*.DS_Store
+
+# --- Tkinter / UI ---
+*.tcl
+*.tk
+
+# --- Supabase / Clés ---
+# (On ignore les fichiers contenant des clés locales)
+supabase/.temp/
+supabase/.backup/
+supabase/keys_local.json
+
+# --- Configs sensibles ---
+*.key
+*.pem
+*.crt
+*.token
+*.secret
+
+# --- VS Code ---
+.vscode/
+.history/
+
+# --- Windows ---
+Thumbs.db
+desktop.ini
